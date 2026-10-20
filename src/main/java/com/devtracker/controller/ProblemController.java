@@ -7,7 +7,6 @@ import com.devtracker.entities.User;
 import com.devtracker.form.ProblemForm;
 import com.devtracker.services.ProblemService;
 import com.devtracker.services.UserService;
-import com.devtracker.support.EmailNormalizer;
 import com.devtracker.support.Helper;
 import jakarta.validation.Valid;
 import org.springframework.format.annotation.DateTimeFormat;
