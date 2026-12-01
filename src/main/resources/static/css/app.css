@@ -55,6 +55,23 @@
     border-color: rgba(30, 41, 59, 0.7);
 }
 
+/* AI Revision Intelligence content */
+.ai-review-content {
+    white-space: pre-line;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.ai-review-section {
+    min-width: 0;
+    padding: 16px;
+}
+
+.ai-review-section .ai-review-content {
+    margin: 0;
+}
+
 /* Interactive Hover Lift */
 .lift {
     transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;

@@ -409,11 +409,11 @@
 
                                 <!-- Recommended Algorithmic Approach -->
                                 <div
-                                    class="rounded-lg border border-violet-200/50 bg-white/80 p-3.5 dark:border-violet-900/40 dark:bg-slate-900/60">
+                                    class="ai-review-section rounded-lg border border-violet-200/50 bg-white/80 p-3.5 dark:border-violet-900/40 dark:bg-slate-900/60">
                                     <span
                                         class="font-mono text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400">Optimal
                                         Algorithmic Approach</span>
-                                    <div class="prose prose-sm dark:prose-invert max-w-none mt-1.5 text-xs leading-6 text-slate-700 dark:text-slate-300 whitespace-pre-line"
+                                    <div class="ai-review-content prose prose-sm dark:prose-invert max-w-none mt-1.5 text-xs leading-6 text-slate-700 dark:text-slate-300"
                                         th:text="${aiReview.recommendedApproach ?: 'No approach details available.'}">
                                         Approach description</div>
                                 </div>
@@ -429,22 +429,22 @@
                                             th:text="${aiReview.complexityAnalysis ?: 'N/A'}">O(N)</p>
                                     </div>
                                     <div
-                                        class="rounded-lg border border-violet-200/50 bg-white/80 p-3 dark:border-violet-900/40 dark:bg-slate-900/60">
+                                        class="ai-review-section rounded-lg border border-violet-200/50 bg-white/80 p-3 dark:border-violet-900/40 dark:bg-slate-900/60">
                                         <span
                                             class="font-mono text-[10px] font-bold uppercase tracking-wider text-amber-500">Common
                                             Pitfalls</span>
-                                        <p class="mt-1 whitespace-pre-line text-slate-700 dark:text-slate-300"
+                                        <p class="ai-review-content mt-1 text-slate-700 dark:text-slate-300"
                                             th:text="${aiReview.commonPitfalls ?: 'N/A'}">Edge cases</p>
                                     </div>
                                 </div>
 
                                 <!-- Revision Checklist -->
                                 <div
-                                    class="rounded-lg border border-violet-200/50 bg-white/80 p-3.5 dark:border-violet-900/40 dark:bg-slate-900/60">
+                                    class="ai-review-section rounded-lg border border-violet-200/50 bg-white/80 p-3.5 dark:border-violet-900/40 dark:bg-slate-900/60">
                                     <span
                                         class="font-mono text-[10px] font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400">Pre-Interview
                                         Revision Checklist</span>
-                                    <div class="mt-1.5 space-y-1.5 text-xs text-slate-700 dark:text-slate-300 whitespace-pre-line"
+                                    <div class="ai-review-content mt-1.5 space-y-1.5 text-xs text-slate-700 dark:text-slate-300"
                                         th:text="${aiReview.revisionChecklist}">Checklist items</div>
                                 </div>
 
